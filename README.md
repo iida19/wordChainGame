@@ -34,7 +34,7 @@ PHPで作成したしりとりWebアプリです。
 ## スクリーンショット
 
 ### ゲーム開始画面
-![ゲーム開始](screenshots/wordChain_toppage.png)
+![ゲーム開始](word-chain-game/screenshots/wordChain_toppage.png)
 
 ### ゲームオーバー画面
-![ゲームオーバー](screenshots/wordChain_gameover.png)
+![ゲームオーバー](word-chain-game/screenshots/wordChain_gameover.png)
